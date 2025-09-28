@@ -1,0 +1,196 @@
+@import '../../../styles/suggestionSearch.scss';
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+
+    .img {
+        display: flex;
+        justify-content: center;
+        height: 100%;
+
+        img {
+            width: 60px;
+            border-radius: 10px;
+            margin-right: 20px;
+        }
+    }
+}
+
+.header {
+    margin-bottom: 20px;
+}
+
+.container_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px auto 0;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: -230px;
+
+    input {
+        width: 400px;
+        height: 45px;
+        padding: 10px 15px;
+        border: 1px solid #ff6040;
+        border-radius: 5px;
+        font-size: 16px;
+        font-style: italic;
+        outline: none;
+        transition: border-color 0.3s, box-shadow 0.3s;
+
+        &:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 5px rgba(204, 65, 37, 0.5);
+        }
+    }
+
+    button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 70px;
+        height: 45px;
+        background: var(--primary);
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.2s;
+
+        &:hover {
+            background: #f90;
+            transform: scale(1.05);
+        }
+
+        &:active {
+            transform: scale(0.95);
+        }
+    }
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #434343;
+    width: 190px;
+
+    .fa-icon {
+        font-size: 36px;
+        margin-right: 20px;
+    }
+
+    .icon_con {
+        position: relative;
+        font-size: 13px;
+        cursor: pointer;
+
+        &:hover > .fa-icon {
+            color: var(--primary);
+        }
+    }
+}
+
+.category {
+    margin-left: -100px;
+    position: relative;
+
+    .category-icon {
+        font-size: 28px;
+        color: var(--primary);
+        cursor: pointer;
+    }
+
+    .category-menu {
+        width: 250px;
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 10;
+        border: 1px solid var(--primary);
+        box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+
+        ul {
+            list-style: none;
+            padding: 0;
+
+            li {
+                padding: 10px 20px;
+                background-color: white;
+                color: black;
+                cursor: pointer;
+                border-bottom: 1px solid #fff;
+
+                &:hover {
+                    background-color: var(--mau-logo);
+                }
+
+                .sub-menu {
+                    display: none;
+                    position: absolute;
+                    min-height: 100%;
+                    top: 0;
+                    left: 100%;
+                    background-color: #fff;
+                    border: 1px solid var(--primary);
+                    min-width: 200px;
+
+                    li {
+                        padding: 10px;
+                        color: var(--primary);
+
+                        &:hover {
+                            background-color: #ffe6e6;
+                        }
+                    }
+                }
+
+                &:hover .sub-menu {
+                    display: block;
+                }
+            }
+        }
+    }
+
+    &:hover .category-menu {
+        display: block;
+    }
+}
+
+.user-icon {
+    position: relative;
+
+    .user-menu {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100px;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        z-index: 1000;
+
+        .user-menu-item {
+            display: block;
+            padding: 10px 20px;
+            color: #333;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background-color 0.2s;
+
+            &:hover {
+                background-color: #f4f4f4;
+            }
+        }
+    }
+}

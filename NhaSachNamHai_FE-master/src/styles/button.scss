@@ -1,0 +1,11 @@
+.button {
+    background-color: #6aa84f;
+
+    cursor: pointer;
+
+    &:hover {
+        background-color: var(--mau-logo);
+        color: black;
+       
+    }
+}
